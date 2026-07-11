@@ -1,8 +1,8 @@
 # MPE to Classic MIDI
 
-A [Logic Pro / MainStage Scripter](https://support.apple.com/guide/logicpro/scripter-lgce13cf1a20/mac)
+A [Logic Pro / MainStage Scripter](https://support.apple.com/guide/logicpro/lgce728c68f6/12.3/mac/15.6)
 script that converts the MPE (MIDI Polyphonic Expression) messages sent by
-controllers such as the [Expressive E Osmose](https://www.expressivee.com/2-osmose)
+controllers such as the [Expressive E Osmose CE](https://www.expressivee.com/178-osmose-49-ce)
 into classic, single-channel MIDI.
 
 ## Why?
